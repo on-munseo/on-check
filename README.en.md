@@ -8,6 +8,8 @@ A remote MCP server that checks Korean official documents before approval — fo
 
 `https://onmunseo.kr/mcp/check`
 
+Part of On Document · stars and release news live in the [main repository](https://github.com/on-munseo/on-munseo.github.io)
+
 </div>
 
 Send a document (HWP/HWPX, PDF, Word) or pasted text (`text`). It is checked for official-document format (date and time notation, attachments, the closing mark), spelling and spacing, dates and weekdays, amounts, list totals and numbering order; each finding comes back with the paragraph number, what to change into what, and why. The checks are rule-based (no AI), and the document itself is not changed.
